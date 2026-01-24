@@ -8,5 +8,13 @@ SAUCE_USERNAMES=<username>
 SAUCE_USERNAMES_LOCKEDOUT=<password who's locked out>
 SAUCE_PASSWORD=<password>
 
+FIRST_NAME=<test_first_name>
+LAST_NAME=<test_last_name>
+POSTAL_CODE=<test_postal_code>
+
+TAX_RATE=<tax_rate used in website>
+
+
+
 
 
