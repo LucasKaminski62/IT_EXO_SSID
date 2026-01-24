@@ -1,0 +1,12 @@
+### Environment variables
+
+This project uses environment variables to manage test credentials.
+Create a `.env` file at the root of the project with the following variables:
+
+```env
+SAUCE_USERNAMES=<username>
+SAUCE_USERNAMES_LOCKEDOUT=<password who's locked out>
+SAUCE_PASSWORD=<password>
+
+
+
