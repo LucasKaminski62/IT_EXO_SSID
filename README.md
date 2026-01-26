@@ -30,9 +30,3 @@ Le fichier `.env` est **exceptionnellement inclus dans ce dépôt GitHub** uniqu
 - Les variables d'environnement sont configurées localement 
 
 
-- La ligne `.env` sera réactivée dans le `.gitignore`
-- Les credentials seront gérés via des variables d'environnement sécurisées
-
-Cette inclusion temporaire est uniquement à des fins pédagogiques pour permettre l'exécution immédiate des tests.
-
----
