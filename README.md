@@ -27,11 +27,9 @@ Le fichier `.env` est **exceptionnellement inclus dans ce dépôt GitHub** uniqu
 
 **En conditions normales de développement :**
 - Le fichier `.env` est **toujours exclu** du contrôle de version (via `.gitignore`)
-- Les variables d'environnement sont configurées localement ou via les secrets CI/CD
-- Ce fichier contient des informations sensibles et ne doit **jamais** être versionné en production
+- Les variables d'environnement sont configurées localement 
 
-**Après évaluation :**
-- Le fichier `.env` sera supprimé du dépôt
+
 - La ligne `.env` sera réactivée dans le `.gitignore`
 - Les credentials seront gérés via des variables d'environnement sécurisées
 
